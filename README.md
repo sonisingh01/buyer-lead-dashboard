@@ -6,27 +6,53 @@ A B2B buyer-lead management dashboard designed to help Indian manufacturers and 
 
 **GitHub Repository:** [buyer-lead-dashboard](https://github.com/sonisingh01/buyer-lead-dashboard)
 
-> **Note:** All companies and contacts displayed in this project are fictional sample data. Buyer discovery, AI classification, email validation, and email sending are simulated. Email validation checks syntax only. The project does not perform real web scraping, Gemini AI classification, external email verification, or Gmail sending. The application is structured to support future API integrations.
+> **Important Note:** All companies and contacts displayed in this project are fictional sample data. Buyer discovery, AI classification, email validation, and email sending are simulated. Email validation checks syntax only. The project does not perform real web scraping, Gemini AI classification, external email verification, or Gmail sending. The application is structured to support future API integrations.
 
 ## Project Workflow
 
 Buyer Discovery → Contact Extraction → Email Validation → AI Classification → Qualified B2B Leads → Email Outreach → Follow-up Tracking → Database Management
 
+## Screenshots
+
+### Overview
+![Overview](screenshots/01-overview.png)
+
+### Buyer Discovery
+![Buyer Discovery](screenshots/02-buyer-discovery.png)
+
+### Leads Management
+![Leads Management](screenshots/03-leads.png)
+
+### Email Validation
+![Email Validation](screenshots/04-email-validation.png)
+
+### AI Classification
+![AI Classification](screenshots/05-ai-classification.png)
+
+### Email Outreach
+![Email Outreach](screenshots/06-email-outreach.png)
+
+### Research Sources
+![Research Sources](screenshots/07-research-sources.png)
+
+### Database Management
+![Database Management](screenshots/08-database.png)
+
 ## Features
 
 - **Overview:** Displays total leads, qualified buyers, valid emails, emails sent, pending follow-ups, and charts.
-- **Buyer Discovery:** Search for potential buyers using product, country, state, city, and buyer type.
+- **Buyer Discovery:** Search for potential buyers using product, country, state, city, and buyer type. Search results are simulated.
 - **Leads Management:** View, search, filter, add, edit, and delete leads. Export lead data as CSV.
 - **Email Validation:** Checks email syntax and categorizes addresses as valid, invalid, or unverified.
 - **AI Classification:** Simulates classification of leads into B2B, B2C, or Irrelevant categories, with explanations and manual override.
 - **Email Outreach:** Provides email templates, recipient selection, message previews, simulated sending, and follow-up tracking.
-- **Research Sources:** Explains platforms used for buyer research, including LinkedIn, Google Maps, ImportYeti, ThomasNet, Apollo, and Lusha.
-- **Database Management:** Maintains saved leads, detects duplicate records, and displays activity history.
+- **Research Sources:** Explains automated and manual buyer research platforms, including LinkedIn, Google Maps, ImportYeti, ThomasNet, Yellow Pages, Yelp, Chamber of Commerce, Apollo, and Lusha.
+- **Database Management:** Maintains saved leads, detects and removes duplicate records, and displays activity history.
 
 ## Technologies Used
 
 - **React:** Builds the dashboard interface using reusable components.
-- **JavaScript:** Handles application logic, search, filtering, validation, and CSV export.
+- **JavaScript:** Handles application logic, search, filtering, validation, classification rules, and CSV export.
 - **HTML:** Provides the structure of the application.
 - **Plain CSS:** Handles styling and responsive layouts.
 - **localStorage:** Stores application data in the browser without requiring a backend.
@@ -75,6 +101,16 @@ Install [Node.js](https://nodejs.org/) before running the project.
 ```text
 buyer-lead-dashboard/
 │
+├── screenshots/
+│   ├── 01-overview.png
+│   ├── 02-buyer-discovery.png
+│   ├── 03-leads.png
+│   ├── 04-email-validation.png
+│   ├── 05-ai-classification.png
+│   ├── 06-email-outreach.png
+│   ├── 07-research-sources.png
+│   └── 08-database.png
+│
 ├── src/
 │   ├── main.jsx
 │   ├── App.jsx
@@ -91,21 +127,21 @@ buyer-lead-dashboard/
 └── README.md
 ```
 
-*Note: This is the expected project structure. The actual files and folders in the repository may differ.*
+*Note: The structure above represents the expected project organization. Make sure the filenames and screenshot paths match the actual files in the repository.*
 
 ## AI Assistance
 
-Claude AI was used extensively during the development of this project to assist with code generation, debugging, and documentation.
+Claude AI was used extensively during the development of this project to assist with code generation, debugging, UI design, and documentation.
 
-Overall idea and prompting was mine. 
+The overall project idea, requirements, and prompts were developed by me. I guided the AI-assisted development process, reviewed the generated implementation, and worked on running and understanding the application.
 
-This project demonstrates an AI-assisted development workflow.
+This project demonstrates the use of AI tools as development assistance while focusing on the practical implementation of the project requirements.
 
 ## Future Improvements
 
 The following integrations can be added in future versions:
 
-- Integrate Gemini API for actual AI-based lead classification.
+- Integrate the Gemini API for actual AI-based lead classification.
 - Use a search API or a Node.js and Express backend for real buyer discovery.
 - Integrate an email verification service for checking email addresses.
 - Connect the Gmail API for actual email sending.
@@ -115,14 +151,15 @@ The following integrations can be added in future versions:
 
 The application is deployed using Vercel.
 
-1. Push the project to GitHub.
-2. Import the GitHub repository into Vercel.
-3. Select the Vite framework preset if it is not detected automatically.
-4. Click **Deploy**.
+1. Push the project to a GitHub repository.
+2. Sign in to [Vercel](https://vercel.com/).
+3. Import the GitHub repository.
+4. Select the Vite framework preset if it is not detected automatically.
+5. Click **Deploy**.
 
 Future changes pushed to the connected GitHub repository can be deployed automatically.
 
-**Live Website:** http://project-buyer-lead-dashboard.vercel.app/
+**Live Website:** [BuyerFinder Dashboard](http://project-buyer-lead-dashboard.vercel.app/)
 
 ## Author
 
